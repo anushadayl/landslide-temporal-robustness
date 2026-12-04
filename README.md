@@ -2,7 +2,7 @@
 
 Research project examining how temporal offsets affect ConvGRU landslide segmentation on Sentinel-2 sequences, and whether temporal-shift augmentation can reduce the effect.
 
-> **Conference status:** submitted; decision pending. This repository shares a concise project summary and data-independent analysis utilities. It does not include the submitted manuscript, private correspondence, satellite imagery, pretrained weights, or model predictions.
+> **Conference status:** submitted; decision pending. This repository shares a concise project summary and data-independent analysis utilities. It does not include the submitted manuscript, private correspondence, satellite imagery, pretrained weights, or raw per-example prediction arrays.
 
 ## Study summary
 
